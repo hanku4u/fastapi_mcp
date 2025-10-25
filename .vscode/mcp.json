@@ -1,0 +1,16 @@
+{
+	"servers": {
+		// "fast-mcp-demo": {
+		// 	"type": "stdio",
+		// 	"command": ".venv\\Scripts\\python.exe",
+		// 	"args": [
+		// 		"C:\\vs-code-projects\\fastapi_mcp\\server.py"
+		// 	]
+		// },
+		"mcp-web-server": {
+			"url": "http://localhost:8000/sse",
+			"type": "http"
+		}
+	},
+	"inputs": []
+}
